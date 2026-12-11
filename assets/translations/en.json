@@ -1,0 +1,28 @@
+{
+  "title": "Notices",
+  "mark_all_read": "Mark all read",
+  "new": "New",
+  "empty_title": "No notices yet",
+  "empty_message": "New notices from your school show up here",
+  "caught_up_title": "You're all caught up",
+  "caught_up_message": "There are no unread notices",
+  "category_empty_title": "Nothing here yet",
+  "error_title": "Couldn't load notices",
+  "error_message": "Check your connection and try again.",
+  "save_failed": "Couldn't mark as read",
+  "refresh_failed": "Couldn't refresh notices",
+  "retry": "Retry",
+  "fail_next": "Fail next request",
+  "language": "Change language",
+  "filter": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes"
+  },
+  "category": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  }
+}
